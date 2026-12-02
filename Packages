@@ -1215,6 +1215,23 @@ Description: AppTools for iOS15-17 Rootless
 Name: AppTools15-17(Rootless)
 Author: aReo
 
+Package: com.foregroundvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: Alex
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.foregroundvpn.tweak_1.0_iphoneos-arm64.deb
+Size: 24284
+MD5sum: 1431e32e30622ac9ded32431091647e1
+SHA1: cdd57521b1b34bc0685d24ab1951adc37d1c1796
+SHA256: 90f3cd3964ad1dfa0b885b057f343be8cccc2f6114607f9a87834139118a0650
+SHA512: 6c0825b40b61f6b8652ace7e9d3fc2d9c700bfe4ef19d5c88c982b13d68f52bf1bdcb01167e385592cdea013e4ab6744058fae68cadadedd8873bfc3371c57fe
+Homepage: https://lkyyp.github.io/
+Description: 按前台应用自动开关系统 VPN。支持多选应用，适用于 Dopamine 无根越狱。
+Name: ForegroundVPN
+Author: Alex
+
 Package: com.hang.zzzj
 Architecture: iphoneos-arm64
 Version: 0.0.1-8+debug
