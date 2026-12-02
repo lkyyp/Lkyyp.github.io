@@ -1232,6 +1232,23 @@ Description: 按前台应用自动开关系统 VPN。支持多选应用，适用
 Name: ForegroundVPN
 Author: Alex
 
+Package: com.foregroundvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.1
+Section: Tweaks
+Maintainer: Alex
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.foregroundvpn.tweak_1.1_iphoneos-arm64.deb
+Size: 24444
+MD5sum: 31f18a584b1683e4e3a6badb4c321682
+SHA1: c03d31232176fb85a6036693d01aaf087e46ce9a
+SHA256: 8749530cd42fd8ca73b0bae65dbf2b838ff095774836692736dd131e7fbaa12c
+SHA512: 84a8a1cbe375a8aa1b4309e0d1ee50b70e935029ebeaebc0f0b87b327c53f00898588af8bad56ad711c79149df96e0d6ec1fc4dd11571ff508688e742f95dd2c
+Homepage: https://lkyyp.github.io/
+Description: 按前台应用自动开关系统 VPN。支持多选应用，适用于 Dopamine 无根越狱。
+Name: ForegroundVPN
+Author: Alex
+
 Package: com.hang.zzzj
 Architecture: iphoneos-arm64
 Version: 0.0.1-8+debug
