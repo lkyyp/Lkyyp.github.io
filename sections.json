@@ -38,7 +38,6 @@
       "name": "系统",
       "pkgs": [
         "byg.iosios.net.iphoneduoicon",
-        "byg.iosios.net.oakstheawesome.solo",
         "com.0xkuj.filzadirprobe",
         "com.alex.solo",
         "com.Axs.3dappversionspoofer",
@@ -82,15 +81,19 @@
         "com.minis.hidencheaders",
         "com.nan.bindfs",
         "com.nx.accode",
+        "com.oakstheawesome.solo",
         "com.susudear.screencore",
         "com.tigisoftware.filza64bit",
         "com.xybp888.callassist15.fugu15",
         "com.xybp888.callassist16.dopamine",
+        "com.xybp888.callassist16.dopamine.roothide",
         "com.xybp888.noapplemobilerepair",
         "com.zhuifeng.dateinfo",
+        "iya.banana.iphoneduoicon.v2",
         "local.minis.hideairdrop",
         "moe.waru.soko",
-        "preferenceloader"
+        "preferenceloader",
+        "wiki.qaq.fila"
       ]
     },
     {
