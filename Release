@@ -9,8 +9,8 @@ Description:
 Support: https://lkyyp.github.io/Lkyyp.github.io/
 Icon: https://lkyyp.github.io/Lkyyp.github.io/CydiaIcon.png
 MD5Sum:
- 48f95512ed112787bad2340fa4ddddc4  88172 Packages
- 97486b229c918b83f77c54ef98463918  35063 Packages.gz
+ 452a8b0d5d9a723b617e23aca352e089  84829 Packages
+ aefa93cb777fa19f981773e4c9991518  34378 Packages.gz
 SHA256:
- 8aed7d12cef4565c9431d6993a85e28854d2d66308118521bf1651490454cdd2  88172 Packages
- fc64b98ff28230c5e0e6da9a84afbc34de10f2971b39a71df6d557ab37ee8a11  35063 Packages.gz
+ f52ab6915d4424dcfbf014ecde0a669b235346d49015274a09f01bec60d7244b  84829 Packages
+ a0b38ac6e341dc27058fc3f2aea0c5cfe46f1f0501a3f4c04ad8bbdda79711d8  34378 Packages.gz
