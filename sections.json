@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "name": "微信",
+      "pkgs": [
+        "com.afn",
+        "com.axs.newfeature",
+        "com.Axs.yuanjiao",
+        "com.junzai.screenshotwatermark"
+      ]
+    },
+    {
+      "name": "灵动岛",
+      "pkgs": [
+        "byg.iosios.net.dynamicislandring",
+        "com.1111",
+        "com.axs.ios16dao",
+        "com.axs.notifyisland",
+        "com.xybp888.perfectdynamiclsland"
+      ]
+    },
+    {
+      "name": "控制中心",
+      "pkgs": [
+        "com.Axs.bofangqi",
+        "com.Axs.ccweathermodule",
+        "com.axs.controlcentre",
+        "com.Axs.kongzhidiy",
+        "com.axs.switchicon",
+        "com.dao.ccless",
+        "com.iosdump.customccbg",
+        "com.rascal.video",
+        "com.susu.sumusicplayercc",
+        "com.yaowell.cowbellx"
+      ]
+    },
+    {
+      "name": "系统",
+      "pkgs": [
+        "byg.iosios.net.iphoneduoicon",
+        "byg.iosios.net.oakstheawesome.solo",
+        "com.0xkuj.filzadirprobe",
+        "com.alex.solo",
+        "com.Axs.3dappversionspoofer",
+        "com.axs.animate",
+        "com.axs.appicondance",
+        "com.axs.appselect",
+        "com.Axs.appstoretroller",
+        "com.Axs.appstoreupdateblock",
+        "com.axs.axon",
+        "com.axs.bigtime",
+        "com.axs.callershow",
+        "com.axs.classicfolders",
+        "com.Axs.classickeyboardxs",
+        "com.axs.clean",
+        "com.axs.cpufree",
+        "com.axs.dockfloat",
+        "com.axs.duostatus",
+        "com.Axs.filzacrack",
+        "com.Axs.filzaswipeselect",
+        "com.axs.gesturepro",
+        "com.Axs.glasssuitex",
+        "com.Axs.hide2less",
+        "com.axs.ipslog",
+        "com.axs.keyboardtools",
+        "com.axs.livewallpaper",
+        "com.axs.lockplayer",
+        "com.axs.minifilza",
+        "com.Axs.mterminal",
+        "com.axs.screenshellpro",
+        "com.Axs.smallboards",
+        "com.axs.snapbackup",
+        "com.axs.snapper4",
+        "com.axs.touchtrail",
+        "com.Axs.touchvis",
+        "com.axs.tweakshub",
+        "com.binglan.kongzhidiy",
+        "com.charlieleung.liquidify",
+        "com.exile90.icleanerpro",
+        "com.flex2areo.apptools15rootless",
+        "com.foregroundvpn.tweak",
+        "com.minis.hidencheaders",
+        "com.nan.bindfs",
+        "com.nx.accode",
+        "com.susudear.screencore",
+        "com.tigisoftware.filza64bit",
+        "com.xybp888.callassist15.fugu15",
+        "com.xybp888.callassist16.dopamine",
+        "com.xybp888.noapplemobilerepair",
+        "local.minis.hideairdrop",
+        "moe.waru.soko",
+        "preferenceloader"
+      ]
+    },
+    {
+      "name": "其他",
+      "pkgs": [
+        "byg.iosios.net.siriplus",
+        "byg.iosios.net.zhifubaobs",
+        "com.alex.bluetoothenhance",
+        "com.axs.appiconbundles",
+        "com.Axs.pogr",
+        "com.Axs.qqnotiavatar",
+        "com.hang.zzzj",
+        "com.spark.snowboard",
+        "com.spark.snowboard.dock",
+        "com.susu.suspendedpets"
+      ]
+    }
+  ],
+  "other": "其他"
+}
