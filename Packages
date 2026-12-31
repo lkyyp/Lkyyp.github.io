@@ -1760,3 +1760,88 @@ Section: 其他
 Description: An awesome MobileSubstrate tweak!
 Name: SuspendedPets
 Author: SuSu
+
+Package: com.oakstheawesome.solo
+Architecture: iphoneos-arm64
+Version: 1.0.2-6
+Maintainer: OaksTheAwesome
+Installed-Size: 2199
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.chenlin8023.soloplus, com.chenlin8023.solo.full
+Replaces: com.chenlin8023.soloplus, com.chenlin8023.solo.full
+Filename: debs/com.oakstheawesome.solo_1.0.2-6_iphoneos-arm64.deb
+Size: 796752
+MD5sum: 42560ec095689981d37f1da3473d0d34
+SHA1: 69a258bbc172790c35d36e38bf03e81412970318
+SHA256: 5210b83706c8a0887d409812ff536b6deda1854972b30e3f99adf14f8dd983b7
+SHA512: 3e166465f5201a352883fa711f88795589c02cb3cd50af397c3bc841a65623087131f79c0917982e99085386176d72c11b5030644aff95cc88bef0982bc40480
+Section: 其他
+Description: An iPhone Duo inspired UI tweak
+Name: Solo
+Author: OaksTheAwesome
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Architecture: iphoneos-arm64e
+Version: 3.5.5
+Priority: optional
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Conflicts:
+Replaces:
+Filename: debs/com.xybp888.callassist16.dopamine.roothide_3.5.5_iphoneos-arm64e.deb
+Size: 3600394
+MD5sum: 4da2e51fcf581aa47d0937fd6f97f1d2
+SHA1: 16a10f79bdfe1a6adfa6755cb7e0412096793658
+SHA256: 78a563a8e7ede806c63ba62d183c4c477ffa19dc6ea9ed5f2efcd24c4f67f027
+SHA512: b4d34e7ac7f8b119f628a851b2a6c5aa764aa1b80424e42b11eb39c122769bf9b5ea84971c890d4d9f8229ec7cf2a74c1c32e995167ef8e89c61b161149a9145
+Homepage:
+Section: 其他
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Name: 电话助手iOS16-正式版(Roothide)
+Author: xybp888
+dev: xybp888
+
+Package: iya.banana.iphoneduoicon.v2
+Architecture: iphoneos-arm64
+Version: 2.0.0~beta38
+Maintainer: Banana
+Installed-Size: 12624
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Filename: debs/iya.banana.iphoneduoicon.v2_2.0.0~beta38_iphoneos-arm64.deb
+Size: 2509428
+MD5sum: 35db9afe07013cd90570c5a4f06bcf23
+SHA1: 6e14ba6a4878568a88803286cfa5ed201ce5c9c2
+SHA256: 239d33d7547ea6f1b37af5615949dd0c053306526bd7972167db5cf6aa0f0dd6
+SHA512: ae5b31174746eed16c9d2b6ea8087085741a8c9c77d7b5a04792fd79a5cee5e0ec197f789e6667cd3a3e68b08822fcb8eee1c9bd9d4b6341e6c7551e5cb32aba
+Section: 其他
+Description: Component-based Lunora status bar designer test build.
+Name: Lunora V2
+Author: Banana
+
+Package: wiki.qaq.fila
+Architecture: iphoneos-arm64
+Version: 0.8.4
+Priority: optional
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 91384
+Depends: firmware (>= 15.0), uikittools, launchctl
+Filename: debs/wiki.qaq.fila_0.8.4_iphoneos-arm64.deb
+Size: 21462974
+MD5sum: 20e740b43567ab88d7155ace880f2f50
+SHA1: 35b6250ba5ddb197075a6b5d1501c2df9d0c58c7
+SHA256: 0b6a68551252c9af6455b3f2370adfc370b3a0ca0f8a2dffff41dc65c8f5210d
+SHA512: 33323ea97571bdd5ea2f43c459eaf33cb08bf0c57b008251354233fb7331506adb7d5ed3be3f06ae7d97e1d1680654221fb13f04f1952d002d794161a14b0e63
+Section: 其他
+Description: Root file manager for rootless bootstraps
+ Browse and edit every file on your device, not just the ones an app is allowed
+ to see. Copy, move and rename with progress you can cancel, create and unpack
+ zip, 7z, rar and tar archives, edit text with syntax highlighting, read plists,
+ preview images and video, open a terminal, and share a folder to your computer
+ over WebDAV. Deleted files go to a trash you can restore from, and the files
+ your device needs in order to boot cannot be deleted by mistake.
+Name: Fila
+Icon: https://owngoal-dev.github.io/Fila/icon.png
+Depiction: https://owngoal-dev.github.io/Fila/
+SileoDepiction: https://owngoal-dev.github.io/Fila/depiction.json
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
