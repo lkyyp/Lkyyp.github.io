@@ -1140,6 +1140,48 @@ Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
+Package: com.axs.snapper4
+Architecture: iphoneos-arm64
+Version: 5.2.0-45
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 2491
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.1)
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
+Filename: debs/com.axs.snapper4_5.2.0-45_无根rootless_图标皮肤.deb
+Size: 1002560
+MD5sum: 68d13decfc9465b244c5922732cbff22
+SHA1: ab790b914bf287325b41a53856e4b2a60ad5b89c
+SHA256: f49e86badac5c61aa187f1ac4bee6889cc5fd869fecb6a60c15be8396433361f
+SHA512: 8d6107c155deca2e654dcd256041957135ca619f0fe2af133908c93b583978cbdc0d7262a9270b129f04958742fb6e553d13585c432464eb284430ee32ddf660
+Section: 系统
+Description: 这是一款截图工具。
+ * 一、基本设置
+ * 1、移动标记：开启后标注内容可拖动调整位置；
+ * 2、功能开关与排序：设置面板内可开关并拖拽排序全部功能。
+ * 二、触发方式
+ * 1、音量增+电源键=：可选系统截图或插件截图；
+ * 2、长按音量减→插件截图：开启后长按音量减约 0.2 秒调出冻结模式。
+ * 三、截图设置
+ * 1、截图仅复制：截图后仅复制到剪贴板；
+ * 2、长截图方式：滚动拼接 / 一镜到底，智能帧匹配自动拼接；
+ * 四、AI 服务（识别与翻译）
+ * 1、Sileo：Sileo 描述页长按翻译纯文本，翻译方式可选百度翻译或 AI 翻译；
+ * 2、AI 互译与问答：中英文互译与中文问答，支持自定义提示词与 AI 对话模式，半屏浮层展示；
+ * 3、文字识别 (OCR)：模型识别截图文字，半屏浮层展示、涂抹选择、一键复制；
+ * 4、百度翻译：自动检测语言双向翻译（中文↔外语），支持图片翻译 / 文本翻译双通道。
+ * 六、图标皮肤（本包新增，无根rootless 版）
+ * 素材目录：<jbroot>/Library/Application Support/Snapper4/Snapper4Resources.bundle/Skins
+ * 设置页里的「图标风格」= 素材目录下的文件夹名，文件夹改名/新增会立刻同步；
+ * 该目录下的素材不会被本包升级/重装覆盖或恢复（包内不含该目录的任何文件）；
+ * 包内自带蓝珀 / 透光 / 玻璃三套，缺的图标自动回退原版。
+ * 五、扩展功能
+ * 1、截图标记：颜色/箭头/自由画线/文字/矩形/圆形/高亮/马赛克/撤回/删除/保存/复制；
+ * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
+Name: Snapper 4
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+
 Package: com.axs.touchtrail
 Architecture: iphoneos-arm64
 Version: 5.2.0-62
@@ -1239,6 +1281,23 @@ MD5sum: 1431e32e30622ac9ded32431091647e1
 SHA1: cdd57521b1b34bc0685d24ab1951adc37d1c1796
 SHA256: 90f3cd3964ad1dfa0b885b057f343be8cccc2f6114607f9a87834139118a0650
 SHA512: 6c0825b40b61f6b8652ace7e9d3fc2d9c700bfe4ef19d5c88c982b13d68f52bf1bdcb01167e385592cdea013e4ab6744058fae68cadadedd8873bfc3371c57fe
+Homepage: https://lkyyp.github.io/
+Section: 系统
+Description: 按前台应用自动开关系统 VPN。支持多选应用，适用于 Dopamine 无根越狱。
+Name: ForegroundVPN
+Author: Alex
+
+Package: com.foregroundvpn.tweak
+Architecture: iphoneos-arm64
+Version: 1.1
+Maintainer: Alex
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.foregroundvpn.tweak_1.1_iphoneos-arm64.deb
+Size: 24444
+MD5sum: 31f18a584b1683e4e3a6badb4c321682
+SHA1: c03d31232176fb85a6036693d01aaf087e46ce9a
+SHA256: 8749530cd42fd8ca73b0bae65dbf2b838ff095774836692736dd131e7fbaa12c
+SHA512: 84a8a1cbe375a8aa1b4309e0d1ee50b70e935029ebeaebc0f0b87b327c53f00898588af8bad56ad711c79149df96e0d6ec1fc4dd11571ff508688e742f95dd2c
 Homepage: https://lkyyp.github.io/
 Section: 系统
 Description: 按前台应用自动开关系统 VPN。支持多选应用，适用于 Dopamine 无根越狱。
@@ -1578,7 +1637,7 @@ MD5sum: d2d92fda39ec5e0e6fb72a1e1cdb68c8
 SHA1: 253660c3a7c43f6e65df66798e6ed71cb7236ee1
 SHA256: f1c1ec19985a686fb5e7a24454d1b1e5afe9061fd134ff9818c6ccb58203bf73
 SHA512: 677ab0099749c42b37c04f85ad98a26bde8e7c51d612a1a9aa110c09200efff35123149ea2a051c721c9d9fdc0f193b3b7addd687d4bc25127dd57c244d652d1
-Section: 插件
+Section: 其他
 Description: 微信超多功能插件集合在一起，你想要的功能全都有，如果遇到微信闪退，请尝试禁用微信热更新，或者更换微信版本，这款插件基本能满足你所有需要，尽情享受吧，搬运工源，永久免费！请大家多多支持！
 Name: 微信功能大杂烩
 Author: AFN Team
@@ -1597,7 +1656,7 @@ MD5sum: 9f9300e1d93677bcae77d88c65529599
 SHA1: 170d695f49ef60783a67e837b327ac42f17fcea1
 SHA256: c54db8b53d53c1533b7d4ab1a2e96ea243846cd94f044b2157b40202d69e803d
 SHA512: a5c74331284402e645b56788e4c3acf63c9d19c99676dce877d1f710446fa221b460b274b23d4e3a43858922a4d0df14adc761556054d0dab897c4609c888bd4
-Section: 插件
+Section: 其他
 Description: GlassSuiteX (SpringBoard-only safe build)
 Name: GlassSuiteX
 Author: wkk
