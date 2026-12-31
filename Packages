@@ -1,3 +1,22 @@
+Package: com.afn
+Architecture: iphoneos-arm64
+Version: 3.6.2
+Maintainer: AFN Team
+Installed-Size: 8068
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.tencent.xin.dkhelper, com.dkjone.dkhelper, com.afn.helper, com.xiaoxin.helper
+Filename: debs/com.afn_3.6.2_iphoneos-arm64.deb
+Size: 2800204
+MD5sum: a7f26e0e4ef1b6403a7a253be60ccaa8
+SHA1: 27e095c06d84ea908b7f371ad657f7dfd82445a1
+SHA256: 40006804d3b9496cfa6b7ce76ac868ca657faf747fca3fd1665dffbe5158e210
+SHA512: baacc121e14ed5ef50dda0a8f1a82862efe1833e8231950505f8867252d64ec1f7fb58604af949ec993a4549810133b5d5eff4e656910a5502135e781b6a8911
+Section: 微信
+Description: AFN(无根版本)
+ 适用于 iOS 15.0 及以上的无根越狱环境。
+Name: AFN(无根)
+Author: AFN Team
+
 Package: com.axs.newfeature
 Architecture: iphoneos-arm64
 Version: 5.2.0-532
@@ -11,6 +30,43 @@ MD5sum: 290a93a67805b9da149ecef83bc7f90e
 SHA1: 5f420470bc641f66a8f3b5c38bf45bcaae0d50f7
 SHA256: 818e10e9afd4660eaf4fb1a89458df132afaf2fae6e3734eeb4b34e301f85c62
 SHA512: 13c77fe0a45002c1f7a023f566a9301c8577754d1e5ca78452e05fbb787ff10f8794ec0464b7d25d2e70aad1700cfcf5d66fc1f30173adbd04d25c63b73a7856
+Section: 微信
+Description: 一个简单的微信插件。功能介绍：
+ * 1.账号信息：用户信息、应用信息、签名信息。
+ * 2.内测功能：微信各版本灰度功能提前享用。
+ * 3.输入窗口：聊天界面输入框美化及增强功能。
+ * 4.实用功能：抢红包、游戏作弊、步数修改、虚拟定位、消息防撤回、消息屏蔽、消息引用、引用消息点击跳转、全屏三击截图、全屏返回手势、后台保活、首页列表长按预览、隐藏微信号、朋友圈显示详细时间。
+ * 5.附件布局：聊天功能面板 2x5布局(可自定义排序)。
+ * 6.信息时间：聊天界面消息时间自定义。
+ * 7.触摸轨迹：微信内置触摸轨迹自定义。
+ * 8.头像设置：微信头像的圆角、个人页头像旋转、聊天界面隐藏头像等功能。
+ * 9.字体加载：在微信内置字体，支持ttf或otf格式。
+ * 10.文件管理：支持文件管理、上传、分享、复制、移动、压缩、删除、重命名；数据存档及恢复、清理数据等。
+ * 11.美化功能(Svip群享受)：
+    11.1 微信头像-自定义位置，状态，特效。
+    11.2 微信铭牌-群聊昵称铭牌。
+    11.3 首页背景、菜单背景等支持多媒体。
+    11.4 底栏背景：隐藏图标文字、特效等。
+    11.5 时间背景、SVG图标随机颜色。
+ * 12.其他功能：输入法隐藏Logo、图片边缘点击关闭、图片信息扩展、微信去广告、绕过越狱检测、自动登录、朋友圈消息尾巴、动态背景。
+Name: NewFeature
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/wechat.png
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/newfeature/js.json
+
+Package: com.axs.newfeature
+Architecture: iphoneos-arm64
+Version: 5.2.0-736
+Priority: optional
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1588
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.axs.newfeature_5.2.0-736_iphoneos-arm64.deb
+Size: 476556
+MD5sum: 8efe0b6974c58c6414eae550ca8f883c
+SHA1: 6b4455864746223188c86365219e70d5b3204754
+SHA256: 77a63bcb713d0084c2c4ec4ec6ef53475262e06d2d7380977d155f03bdcb8b03
+SHA512: b6dd92b14c39d7a97be0669f1365922548f67c166ab12c84bd77db2c82d126309c0e684342bdf2e990777b49db11cbf0739f846674578cb9958d8b66204e1dcc
 Section: 微信
 Description: 一个简单的微信插件。功能介绍：
  * 1.账号信息：用户信息、应用信息、签名信息。
@@ -114,6 +170,29 @@ Name: ios16~17动态岛
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
+
+Package: com.axs.notifyisland
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Maintainer: Axs
+Installed-Size: 444
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.axs.notifyisland_1.1.1_iphoneos-arm64.deb
+Size: 53540
+MD5sum: d8bbe0be7653f9b0c0ba6d9dfdc9c5c8
+SHA1: e18e166ecad5126f8f6ba073cc2300433c2c3a1c
+SHA256: fbf778849b8cdcff3698d4f81d1c14fe8d144a15cea237e8c6e870aeb61a2365
+SHA512: dc371f994ab39bd15f3c73efe8a18886ec6adfcfbb01238fcd547e2989b2bf02abb193e919135cf5b02760a16210e0304f080bfd9b15ebd4f1c82d0e7346225e
+Section: 灵动岛
+Description: 灵动通知，功能介绍:
+  * 1.在灵动岛上显示精美的消息通知；
+  * 2.支持自定义背景（视频、图片、纯代码格式）；
+  * 3.支持自定义尺寸、字体及垂直偏移；
+  * 4.支持点击岛上消息跳转app。
+Name: NotifyIsland
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/notifyisland.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/notifyisland/js.json
 
 Package: com.xybp888.perfectdynamiclsland
 Architecture: iphoneos-arm64
@@ -242,6 +321,23 @@ Section: 控制中心
 Description: iOS 14-17 控制中心背景自定义
 Name: CustomCCBg
 Author: iosdump
+
+Package: com.rascal.video
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Maintainer: Rascal
+Installed-Size: 280
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Filename: debs/com.rascal.video_0.0.1_iphoneos-arm64.deb
+Size: 40992
+MD5sum: 27dfde40369af91c394c16ed3447435f
+SHA1: 6813a2c400b00413119771b483bab4274743bbc0
+SHA256: 6323d7e379259711792187a93640d42709ae0497ffd8fc9ca438987cf8e8c579
+SHA512: 2f225fc9dd6bd10750e3e8657815c21b16c69b531f41879c23e69a18fa1c57201e1d83181801cddf07fa4aebb96e73cefda6392a9533774a7a2007d415a2a557
+Section: 控制中心
+Description: 神秘功能
+Name: 控制中心视频模块
+Author: Rascal
 
 Package: com.yaowell.cowbellx
 Architecture: iphoneos-arm64
@@ -598,6 +694,25 @@ Author: korboy
 Icon: https://axs66.github.io/pro/icon/filza.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/filzaswipeselect/js.json
 
+Package: com.Axs.glasssuitex
+Architecture: iphoneos-arm64
+Version: 1.5
+Maintainer: Axs
+Installed-Size: 7740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
+Size: 2645184
+MD5sum: 9dbb9257d8716bfa31bb9cb272a6712d
+SHA1: 2510a05c1c0d07cb11c185136a810c0f3d108f5d
+SHA256: 6019d22f387e9890b277ed4d0d176324f9d7fb97a1cf2fc51250f9cbc5c392f7
+SHA512: 70242ed5d12eb1b0e90cd9bef87a4c9493cd46dc3f2707c300529a7c12bfcecddebc57b6ab7be478726626d5f0e1f36ed78a13a80122be9f5b415b9197ed1bb1
+Section: 系统
+Description: cool
+Name: GlasscapeX
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/glasssuitex.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
+
 Package: com.Axs.hide2less
 Architecture: iphoneos-arm64
 Version: 0.1.3
@@ -734,6 +849,25 @@ Name: Animate
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/animate.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/animate/js.json
+
+Package: com.axs.appicondance
+Architecture: iphoneos-arm64
+Version: 5.2.0-9+local1
+Maintainer: Axs
+Installed-Size: 731
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.axs.appicondance_5.2.0-9+local1_iphoneos-arm64.deb
+Size: 249960
+MD5sum: 123b7236ff64003fa12273e68725f06f
+SHA1: ed2dfcd46811d815802ad63b5c2dfe997ca67b4c
+SHA256: 3a2493edce165748d8c739f72163483c04fca4a0d107d81126e69f51cc647405
+SHA512: f5e08768b73e63e53269bf54070590c943a8947d12d223d909e0f1617e31de326526c3c9c62f0b3c998a7b42f0210ac3350eb173c03dd785f87b9332b50e8080
+Section: 系统
+Description: SpringBoard 主屏图标浮动
+ * 开启后，主屏与 Dock 图标持续波浪列队舞动。
+Name: AppiconDance
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
 
 Package: com.axs.appselect
 Architecture: iphoneos-arm64
@@ -1232,6 +1366,23 @@ Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 
+Package: com.binglan.kongzhidiy
+Architecture: iphoneos-arm64
+Version: 9.9.9
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 510872
+MD5sum: ca3f7ee0bec01c3a76e8ea46aa3cf906
+SHA1: 81845e5a5c63e4f9bc0b5d794c2e8ac5696de994
+SHA256: 6285a3b9860e51b4928eae454ec87b1bfd9cc6114bf310ceaf2bf779b058347d
+SHA512: 9ebed588e85bc004b84e7a98b4218cd8bae1e81db0d6937035dc6f854d3c307bc7e07e5d5f02706f9b3d58c3ef705445e1df79f396c17f381f96f15c97a8927a
+Section: 系统
+Description: 控制中心免挂载纯净无授权版
+Name: CCPrimeX
+Author: binglan
+
 Package: com.exile90.icleanerpro
 Architecture: iphoneos-arm64
 Version: 7.10.0
@@ -1530,6 +1681,26 @@ Name: QQ通知头像
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/qq.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.alex.bluetoothenhance
+Architecture: iphoneos-arm64
+Version: 5.8.8.1-1
+Maintainer: Alex
+Installed-Size: 961
+Provides: com.axs.headsetbridge
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.alex.kuwoprobe, com.axs.headsetbridge, com.axs.cloudcoldprobe, com.axs.kuwocoldprobe, com.axs.headsetplay, com.axs.headsetcardtimer, com.axs.headsetplaycardtest, com.axs.closeactiondiagnostic, com.axs.headsetplaycarddiagnostic
+Replaces: com.axs.headsetbridge
+Filename: debs/com.alex.bluetoothenhance_5.8.8.1-1_iphoneos-arm64.deb
+Size: 228892
+MD5sum: 5d017bcb6acca8b0bf569f26b9651f58
+SHA1: e853e647a859c5dff49757f78bc8b22964780850
+SHA256: 3480a421090006bd16dd11b86ccc22b16ab0bd859055121b6f59046ddd8f8172
+SHA512: 23e38063f3e1fce2e1029c853b74bbb3378f153927be249ba48e9dbe3f80da2fc4fc93b74a308bfe97053bd39e979577988c53a7376ae89a3c83a68ae1626e14
+Section: 其他
+Description: 蓝牙耳机自动播放，增加蓝牙弹窗收回时间调节，目前仅在网易云9.6.25酷我12.0.0真机测试，其他请等待更新
+Name: 蓝牙增强
+Author: Alex
 
 Package: com.axs.appiconbundles
 Architecture: iphoneos-arm64
