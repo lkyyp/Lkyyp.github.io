@@ -17,7 +17,7 @@ if [ -f overrides.json ] && command -v python3 >/dev/null 2>&1; then
   python3 scripts/apply-overrides.py || echo "(override 应用跳过)"
 fi
 # 分类：sections.json 里 keep 的保留，按 orig 匹配 deb 原始分区名，
-# 认领不到的一律归入兜底分类「插件」，绝不输出「～其它」这类历史分区名
+# 认领不到的一律归入兜底分类「其他」，绝不输出「～其它」这类历史分区名
 # 必须在 apply-overrides.py 之后跑（那边可能改 Name/Description），在 gzip 之前跑
 if [ -f sections.json ] && command -v python3 >/dev/null 2>&1; then
   echo "分类配置: $(head -c 300 sections.json)"
