@@ -1495,6 +1495,26 @@ Description: No Apple MobileRepair
 Name: No Apple MobileRepair(RootHide)
 Author: xybp888
 
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64
+Version: 1.5.9+net.11
+Maintainer: zhuifeng
+Installed-Size: 1994
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.5.9+net.11_iphoneos-arm64.deb
+Size: 318068
+MD5sum: 3b8c15e767c6d6a094cf19abeddd40f2
+SHA1: 93d0ecd66e07d37746df7f209815efe055c43eef
+SHA256: 9b326c3b3da5a4fdb46b8349d1d0b96123ee471f6e6bb33feec2f23bf34a078a
+SHA512: 2dd4d56776f3d5d9e5269dbaed4cb9b909672fd29a5b8bd145c08d2151109c47e0d460ac8c8b1df32f44e32cc003ccca53b0ad0cab347086c16ce5c79dc967d7
+Section: 系统
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
 Package: moe.waru.soko
 Architecture: iphoneos-arm64
 Version: 1.0.0-rc.3-1+debug
